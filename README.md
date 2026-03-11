@@ -8,3 +8,6 @@ Call tck/tk GUI or command with FFM Panama.
 4. Copy tcl8.6 and tk8.6 folder next to Main.java or Mainkt.kt.
 11. `javac -cp . Main.java` or `kotlinc -cp . Mainkt.kt`
 12. `java -cp . Main` or `kotlin -cp . Mainkt`
+
+# Result
+<img width="161" height="75" alt="image" src="https://github.com/user-attachments/assets/31c61d4b-d703-4e2d-8639-9e402c00ca1b" />
