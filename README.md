@@ -1,5 +1,5 @@
 # java-tk-ffm-example
-Call tck/tk GUI or command with FFM Panama.
+Call tcl/tk GUI or command with FFM Panama.
 
 # Prerequisite
 1. Java 22 equal or higher.
